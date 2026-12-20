@@ -24,7 +24,7 @@ Tips: You could enable/disable any module at `lua/control.lua` as you like.
 
 ### [pynvim](https://github.com/neovim/pynvim)
 
-It's a python module for python client to communicate with NeoVim(*also a checkhealth node*). You'd better install it by executing `pip install pynvim`, because some plugins may depend on it.
+It's a python module for python client to communicate with NeoVim(*also a checkhealth node*). You'd better install it using your favorite packages manager, because some plugins may depend on it.
 
 ### [tree-sitter-cli](https://github.com/tree-sitter/tree-sitter/blob/master/crates/cli/README.md)
 

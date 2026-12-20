@@ -145,7 +145,6 @@ local function run_file()
   elseif filetype == "make" then
     vim.cmd [[
       exec "!compiledb -n make"
-      exec "LspRestart"
       exec "NvimTreeRefresh"
     ]]
   elseif filetype == "sh" then
@@ -212,8 +211,4 @@ keymap("n", "r", run_file, opts)
 
 
 -- delete some default lsp keymaps
-safe_keydel('n', 'grn')
-safe_keydel('n', 'grr')
-safe_keydel('n', 'gri')
-safe_keydel('n', 'grt')
-safe_keydel({'n', 'x'}, 'gra')
+safe_keydel('n', 'grx') -- codelens not enabled
