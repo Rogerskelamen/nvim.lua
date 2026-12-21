@@ -75,6 +75,7 @@ vim.opt.whichwrap:append "<,>,[,],h,l" -- keys like h/l can jump to next line
 vim.opt.iskeyword:append "-" -- some-words-like-this can be deleted using 'dw'
 
 for k, v in pairs(options) do
+  ---@diagnostic disable-next-line: assign-type-mismatch
   vim.opt[k] = v
 end
 

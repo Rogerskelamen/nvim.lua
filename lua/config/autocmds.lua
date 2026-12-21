@@ -5,7 +5,7 @@ api.nvim_create_autocmd("FileType", {
   group = user_autogroup,
   callback = function()
     -- remove 'o'，avoiding o/O insert comments automatically
-    vim.opt_local.formatoptions:remove({ "o" })
+    vim.opt_local.formatoptions:remove("o")
   end,
 })
 
